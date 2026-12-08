@@ -1,0 +1,19 @@
+# Render Blueprint：把整個專案推到 GitHub 後，在 Render 選 New > Blueprint 即可
+services:
+  - type: web
+    name: deskbuddy-server
+    runtime: python
+    plan: free              # 想避免休眠改成 starter
+    rootDir: server
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: DEVICE_TOKEN
+        sync: false
