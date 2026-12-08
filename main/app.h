@@ -15,7 +15,7 @@
 /* ================= 網路（改成你自己的）================= */
 #define WIFI_SSID    "YOUR_WIFI_NAME"
 #define WIFI_PASS    "YOUR_WIFI_PASSWORD"
-#define SERVER_URI   "wss://deskbuddy-server.onrender.com"   /* Render 給你的網址，改成 wss:// 開頭 */
+#define SERVER_URI   "wss://deskbuddy-server-qazh.onrender.com"   /* Render WebSocket backend */
 #define DEVICE_TOKEN "change-me-to-a-long-random-string"      /* 要和 Render 上的 DEVICE_TOKEN 一樣 */
 
 /* ================= 偵測與說話參數 ================= */
